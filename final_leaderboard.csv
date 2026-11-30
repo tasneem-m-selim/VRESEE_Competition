@@ -3,7 +3,7 @@ gemini-3.8-flash,33.33,33.09
 Human6_BiGRU,32.0,31.94
 Human3_BiLstm,32.0,30.38
 qwen3-coder,30.67,26.61
-tasneem-m-selim,29.33,29.88
+Logistic regression,29.33,29.88
 qwen2.5-coder:14b,28.0,26.58
 devstral-small-2:latest,28.0,26.94
 deepcoder:14b,26.67,19.12
